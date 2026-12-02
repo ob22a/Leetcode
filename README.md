@@ -14,8 +14,8 @@ Welcome to my LeetCode solutions repository!
 
 | Difficulty | Count |
 |------------|-------|
-| <span style='color:green'>Easy</span> | 306 |
-| <span style='color:orange'>Medium</span> | 343 |
+| <span style='color:green'>Easy</span> | 305 |
+| <span style='color:orange'>Medium</span> | 344 |
 | <span style='color:red'>Hard</span> | 63 |
 
 ### Topics Overview
@@ -146,7 +146,7 @@ Welcome to my LeetCode solutions repository!
 ## 📚 Problems by Difficulty
 
 <details>
-<summary id="easy"><strong>Easy</strong> (Total: 306)</summary>
+<summary id="easy"><strong>Easy</strong> (Total: 305)</summary>
 
 - **506. [Relative Ranks](./0506-relative-ranks)**
 - **653. [Two Sum IV - Input is a BST](./0653-two-sum-iv-input-is-a-bst)**
@@ -412,7 +412,6 @@ Welcome to my LeetCode solutions repository!
 - **657. [Robot Return to Origin](./657-robot-return-to-origin)**
 - **66. [Plus One](./66-plus-one)**
 - **661. [Image Smoother](./661-image-smoother)**
-- **67. [Add Binary](./67-add-binary)**
 - **674. [Longest Continuous Increasing Subsequence](./674-longest-continuous-increasing-subsequence)**
 - **680. [Valid Palindrome II](./680-valid-palindrome-ii)**
 - **682. [Baseball Game](./682-baseball-game)**
@@ -457,7 +456,7 @@ Welcome to my LeetCode solutions repository!
 </details>
 
 <details>
-<summary id="medium"><strong>Medium</strong> (Total: 343)</summary>
+<summary id="medium"><strong>Medium</strong> (Total: 344)</summary>
 
 - **1002. [Maximum Width Ramp](./1002-maximum-width-ramp)**
 - **1009. [Pancake Sorting](./1009-pancake-sorting)**
@@ -742,6 +741,7 @@ Welcome to my LeetCode solutions repository!
 - **650. [2 Keys Keyboard](./650-2-keys-keyboard)**
 - **654. [Maximum Binary Tree](./654-maximum-binary-tree)**
 - **658. [Find K Closest Elements](./658-find-k-closest-elements)**
+- **67. [Add Binary](./67-add-binary)**
 - **670. [Maximum Swap](./670-maximum-swap)**
 - **673. [Number of Longest Increasing Subsequence](./673-number-of-longest-increasing-subsequence)**
 - **678. [Valid Parenthesis String](./678-valid-parenthesis-string)**
@@ -2812,7 +2812,7 @@ Welcome to my LeetCode solutions repository!
   _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
 
 - **67. [Add Binary](./67-add-binary)**  
-  _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
+  _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
 
 - **78. [Subsets](./78-subsets)**  
   _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
@@ -5591,7 +5591,7 @@ Welcome to my LeetCode solutions repository!
   _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
 
 - **67. [Add Binary](./67-add-binary)**  
-  _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
+  _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
 
 - **670. [Maximum Swap](./670-maximum-swap)**  
   _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
@@ -6637,7 +6637,7 @@ Welcome to my LeetCode solutions repository!
   _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
 
 - **67. [Add Binary](./67-add-binary)**  
-  _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
+  _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
 
 - **682. [Baseball Game](./682-baseball-game)**  
   _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
@@ -7700,7 +7700,7 @@ Welcome to my LeetCode solutions repository!
   _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
 
 - **67. [Add Binary](./67-add-binary)**  
-  _Difficulty:_ <span style="color:green"><strong>Easy</strong></span>  
+  _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
 
 - **678. [Valid Parenthesis String](./678-valid-parenthesis-string)**  
   _Difficulty:_ <span style="color:orange"><strong>Medium</strong></span>  
